@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "OwO Bot Guide",
+  "short_name": "OwO Guide",
+  "description": "Mobile-first guide to the official Discord OwO Bot (owobot.com) with commands, replies, 1,349 real Discord emojis & animated GIFs, and official meme templates.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#111317",
+  "background_color": "#111317",
+  "categories": ["entertainment", "reference", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

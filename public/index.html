@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>OwO Bot Guide</title>
+    <meta
+      name="description"
+      content="Mobile-first guide to the official Discord OwO Bot (owobot.com) with commands, live bot replies, 1,349 real Discord emojis & animated GIFs, and official meme templates."
+    />
+    <meta property="og:title" content="OwO Bot Guide" />
+    <meta
+      property="og:description"
+      content="Browse official OwO Bot commands, live bot replies, all 1,349 real Discord emojis & GIFs, and official meme templates."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111317" id="themeColorMeta" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="OwO Guide" />
+
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/assets/official/owobot-icon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css?v=6" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <a href="#commands" class="brand" id="brandLink" aria-label="OwO Bot Guide home">
+          <img
+            src="/assets/official/owobot-icon.png"
+            alt=""
+            class="brand-icon"
+            width="24"
+            height="24"
+          />
+          <span>OwO Bot Guide</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-link is-active" data-tab="commands" aria-current="page">
+            Commands
+          </button>
+          <button type="button" class="nav-link" data-tab="emojis">
+            Official Emojis
+          </button>
+          <button type="button" class="nav-link" data-tab="media">
+            GIFs &amp; Memes
+          </button>
+          <button type="button" class="nav-link" data-tab="botkit">
+            Bot Kit
+          </button>
+          <button type="button" class="nav-link" data-tab="saved">
+            Saved <span class="nav-count" id="desktopSavedCount">0</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Switch to light theme"
+            title="Switch theme"
+          >
+            <svg class="icon-svg icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-svg icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+          <button type="button" class="install-btn" id="installBtn" hidden>
+            Install App
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-shell" id="mainContent">
+      <!-- Compact editorial hero banner using official owobot.com icon -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-copy">
+          <h1 class="hero-title">Original OwO Bot commands, emojis &amp; GIFs</h1>
+          <p class="hero-subtitle">
+            Direct from official <strong>owobot.com</strong> &amp; Discord-OwO-Bot source — browse real Discord emojis, animated GIFs, official replies, and meme templates.
+          </p>
+          <p class="hero-meta" id="catalogStats">
+            102 commands · 1,349 official emojis (431 GIFs) · 8 meme templates
+          </p>
+        </div>
+        <div class="hero-art">
+          <img
+            src="/assets/official/owobot-icon.png"
+            alt="Official OwO Bot icon from owobot.com"
+            class="hero-mascot"
+            width="160"
+            height="160"
+            loading="eager"
+          />
+        </div>
+      </section>
+
+      <!-- Shared Search Bar -->
+      <section class="search-bar-wrap" aria-label="Search guide">
+        <label class="sr-only" for="globalSearch">Search commands, official emojis, IDs, or meme templates</label>
+        <div class="search-field">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="globalSearch"
+            placeholder="Search hunt, cowoncy, gem, slot_gif, drake..."
+            autocomplete="off"
+          />
+          <button
+            type="button"
+            class="search-clear"
+            id="clearSearchBtn"
+            aria-label="Clear search"
+            hidden
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- COMMANDS VIEW -->
+      <section class="view-panel" id="view-commands" aria-label="Commands list">
+        <div class="filter-strip" id="commandFilters" role="tablist" aria-label="Command categories"></div>
+        <div class="results-meta">
+          <span id="commandCountText">Showing commands</span>
+        </div>
+        <div class="commands-grid" id="commandsGrid" data-testid="commands-grid"></div>
+      </section>
+
+      <!-- OFFICIAL EMOJIS VIEW -->
+      <section class="view-panel" id="view-emojis" aria-label="Official OwO Bot Discord emojis" hidden>
+        <div class="filter-strip" id="emojiFilters" role="tablist" aria-label="Official emoji categories"></div>
+        <div class="results-meta">
+          <span id="emojiCountText">Loading official emojis...</span>
+          <span class="results-hint">Tap any emoji to preview, copy tag or download</span>
+        </div>
+        <div class="emojis-grid" id="emojisGrid" data-testid="emojis-grid"></div>
+        <div class="load-more-wrap" id="emojiLoadMoreWrap" hidden>
+          <button type="button" class="btn-secondary load-more-btn" id="emojiLoadMoreBtn">
+            Load more emojis
+          </button>
+        </div>
+      </section>
+
+      <!-- OFFICIAL GIFs & MEME TEMPLATES VIEW -->
+      <section class="view-panel" id="view-media" aria-label="Official OwO Bot GIFs and meme templates" hidden>
+        <p class="official-note">
+          Official OwO Bot (<strong>owobot.com</strong>) ships <strong>1,349 custom &amp; animated Discord emojis</strong> plus <strong>8 meme templates</strong> rather than separate sticker packs. Preview and download any real PNG, GIF, or template below.
+        </p>
+        <div class="filter-strip" id="mediaFilters" role="tablist" aria-label="Official media filter">
+          <button type="button" class="filter-btn is-active" data-kind="all" role="tab" aria-selected="true">All Official Media</button>
+          <button type="button" class="filter-btn" data-kind="gif" role="tab" aria-selected="false">Animated GIFs</button>
+          <button type="button" class="filter-btn" data-kind="meme" role="tab" aria-selected="false">Meme Templates (8)</button>
+        </div>
+        <div class="results-meta">
+          <span id="mediaCountText">Showing official media</span>
+        </div>
+        <div class="stickers-grid" id="mediaGrid" data-testid="media-grid"></div>
+      </section>
+
+      <!-- PYTHON BOT KIT (ZIP + REAL OFFICIAL LOGO, BANNER, BIO & STATUS) VIEW -->
+      <section class="view-panel" id="view-botkit" aria-label="Python Discord Bot download kit" hidden>
+        <div class="botkit-hero-card">
+          <div class="botkit-banner-wrap">
+            <img
+              src="/downloads/owo-bot-banner.gif"
+              alt="Official OwO Bot Support Server Animated Banner (960x540)"
+              class="botkit-banner-img"
+              width="960"
+              height="540"
+              loading="lazy"
+            />
+          </div>
+          <div class="botkit-head-row">
+            <img
+              src="/downloads/owo-bot-logo.png"
+              alt="Real Official OwO Bot Discord Avatar (512x512)"
+              class="botkit-logo-img"
+              width="72"
+              height="72"
+              loading="lazy"
+            />
+            <div class="botkit-head-copy">
+              <h2 class="botkit-title">OwO Bot — Master Copy (Python)</h2>
+              <p class="botkit-sub">119/119 Screenshot Commands (243 w/ aliases) · Interactive UI · SQLite (<code>owo_bot.db</code>)</p>
+            </div>
+          </div>
+
+          <div class="dialog-specs botkit-specs">
+            <div class="spec-box"><span class="spec-label">Bot Name</span><span class="spec-value">OwO#8456</span></div>
+            <div class="spec-box"><span class="spec-label">Commands Verified</span><span class="spec-value">119 / 119 ✓</span></div>
+            <div class="spec-box spec-wide"><span class="spec-label">Official Bio (About Me)</span><span class="spec-value">OwO What's this? Type 'owo help' for a list of commands!</span></div>
+            <div class="spec-box spec-wide"><span class="spec-label">Official Live Status (Streaming)</span><span class="spec-value">with {guilds} servers! · twitch.tv/owobotplays</span></div>
+            <div class="spec-box spec-wide"><span class="spec-label">Owner ID (Unlimited Give + 100% Luck)</span><span class="spec-value">1551543508991611075</span></div>
+            <div class="spec-box"><span class="spec-label">SQLite DB</span><span class="spec-value">owo_bot.db (16 tables)</span></div>
+            <div class="spec-box"><span class="spec-label">Embed Color</span><span class="spec-value">#7DBCEB (Official)</span></div>
+          </div>
+
+          <p class="official-note">
+            Real Discord profile note: Official bot user <code>408785106942164992</code> has <code>banner: null</code> on Discord, so the animated GIF/PNG banner &amp; splash below are the <strong>real official graphics</strong> from <code>discord.gg/owobot</code>, and the avatar is the <strong>exact real Discord CDN avatar</strong>.
+          </p>
+
+          <div class="botkit-actions">
+            <a class="btn-primary botkit-dl-btn" href="/download/bot-zip" download="owo-discord-bot-python.zip">
+              Download Master Copy ZIP (2.6 MB)
+            </a>
+            <button type="button" class="btn-secondary" data-copy="OwO What's this? Type 'owo help' for a list of commands!">
+              Copy Bio
+            </button>
+            <a class="btn-secondary botkit-dl-btn" href="/download/logo" download="owo-bot-logo.png">
+              Real Logo (PNG)
+            </a>
+            <a class="btn-secondary botkit-dl-btn" href="/download/banner-gif" download="owo-bot-banner.gif">
+              Real Banner (GIF)
+            </a>
+            <a class="btn-secondary botkit-dl-btn" href="/download/banner" download="owo-bot-banner.png">
+              Real Banner (PNG)
+            </a>
+            <a class="btn-secondary botkit-dl-btn" href="/download/splash" download="owo-bot-splash.png">
+              Real Splash (PNG)
+            </a>
+          </div>
+        </div>
+
+        <div class="botkit-grid">
+          <article class="botkit-card">
+            <h3 class="botkit-card-title">Master Copy Features (38 Files)</h3>
+            <ul class="botkit-list">
+              <li><strong>Interactive <code>owo top</code> &amp; <code>owo my</code>:</strong> Select dropdown (8 boards), <code>My Rank</code> / <code>Top</code> buttons &amp; <code>&laquo; &lsaquo; page/total &rsaquo; &raquo;</code> pagination</li>
+              <li><strong>Exact <code>owo help</code> + <code>owo help {command}</code>:</strong> Matches all 10 official categories &amp; clickable guild link</li>
+              <li><strong>Emotes &amp; Actions GIF Embeds:</strong> All 20 emotes &amp; 22 actions (like <code>owo cry</code>) with verbatim official messages + anime GIFs</li>
+              <li><strong>New commands:</strong> <code>dismantle</code>, <code>boss</code>, <code>avatar</code>, <code>tradeoffer</code>, <code>waddle</code>, <code>communismcat</code>, <code>emergencymeeting</code>, <code>headpat</code>, <code>link</code>, <code>guildlink</code>, <code>patreon</code>, <code>announcement</code>, <code>rules</code>, <code>suggest</code>, <code>shards</code>, safe <code>math</code></li>
+              <li><strong>SQLite <code>owo_bot.db</code> (16 tables)</strong> + <code>emotes_data.json</code> + <code>action_media.json</code> + 1,349 official emojis</li>
+              <li>8 modular cogs + real avatar/banner/splash + 8 meme templates + Owner 100% luck</li>
+            </ul>
+          </article>
+
+          <article class="botkit-card">
+            <h3 class="botkit-card-title">Quick Start (PC / Termux)</h3>
+            <ol class="botkit-list botkit-steps">
+              <li>Extract <code>owo-discord-bot-python.zip</code></li>
+              <li>Copy <code>.env.example</code> → <code>.env</code> and paste your <code>DISCORD_TOKEN</code></li>
+              <li>Paste <strong>Official Bio</strong> from <code>BOT_PROFILE.txt</code> into Discord Portal</li>
+              <li>Turn ON <strong>Message Content</strong> &amp; <strong>Server Members</strong> intents</li>
+              <li>Run <code>pip install -r requirements.txt</code> &amp; <code>python bot.py</code></li>
+              <li>Auto-syncs emojis &amp; live status on startup! Run <code>owo syncemojis all</code> for all 1,349</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <!-- SAVED VIEW -->
+      <section class="view-panel" id="view-saved" aria-label="Saved bookmarks" hidden>
+        <div class="results-meta">
+          <span id="savedSummaryText">Saved items</span>
+          <button type="button" class="text-action-btn" id="clearSavedBtn" hidden>Clear all</button>
+        </div>
+        <div id="savedContainer" data-testid="saved-container"></div>
+      </section>
+    </main>
+
+    <!-- Mobile Fixed Bottom Navigation (Thumb Zone, 64px) -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button type="button" class="bottom-tab is-active" data-tab="commands" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="4 17 10 11 4 5"></polyline>
+          <line x1="12" y1="19" x2="20" y2="19"></line>
+        </svg>
+        <span>Commands</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="emojis">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+          <line x1="9" y1="9" x2="9.01" y2="9"></line>
+          <line x1="15" y1="9" x2="15.01" y2="9"></line>
+        </svg>
+        <span>Emojis</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="media">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+          <circle cx="8.5" cy="8.5" r="1.5"></circle>
+          <path d="m21 15-5-5L5 21"></path>
+        </svg>
+        <span>GIFs/Memes</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="botkit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span>Bot Kit</span>
+      </button>
+      <button type="button" class="bottom-tab" data-tab="saved">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path>
+        </svg>
+        <span>Saved</span>
+      </button>
+    </nav>
+
+    <!-- Command Detail & Live Reply Simulator Sheet/Modal -->
+    <dialog class="detail-dialog" id="commandDialog" aria-labelledby="cmdDialogTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker" id="cmdDialogCategory"></p>
+          <h2 class="dialog-title" id="cmdDialogTitle"></h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeCmdDialog" aria-label="Close command details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body" id="cmdDialogBody"></div>
+    </dialog>
+
+    <!-- Official Emoji / Meme Preview & Download Sheet/Modal -->
+    <dialog class="detail-dialog" id="assetDialog" aria-labelledby="assetDialogTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker" id="assetDialogTag"></p>
+          <h2 class="dialog-title" id="assetDialogTitle"></h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeAssetDialog" aria-label="Close asset preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body" id="assetDialogBody"></div>
+    </dialog>
+
+    <!-- iOS Install Guide Dialog -->
+    <dialog class="detail-dialog compact-dialog" id="iosDialog" aria-labelledby="iosDialogTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="dialog-header">
+        <h2 class="dialog-title" id="iosDialogTitle">Install on iPhone or iPad</h2>
+        <button type="button" class="icon-btn" id="closeIosDialog" aria-label="Close install guide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+        <p class="dialog-prose">
+          1. Tap the <strong>Share</strong> icon in Safari's toolbar.<br />
+          2. Scroll down and tap <strong>Add to Home Screen</strong>.<br />
+          3. Launch <strong>OwO Guide</strong> offline anytime.
+        </p>
+      </div>
+    </dialog>
+
+    <!-- Offline Notice Banner -->
+    <div class="offline-banner" id="offlineBanner" role="status" hidden>
+      Offline mode — cached guide &amp; meme templates available
+    </div>
+
+    <!-- Non-blocking Toast Feedback -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/js/app.js?v=6"></script>
+  </body>
+</html>

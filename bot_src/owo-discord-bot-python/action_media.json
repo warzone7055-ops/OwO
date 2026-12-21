@@ -1,0 +1,333 @@
+{
+  "blush": {
+    "reaction": "blush",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/blush/ZH5myuNxSD.gif",
+      "https://cdn.otakugifs.xyz/gifs/blush/jEYLG5UfvY.gif",
+      "https://cdn.otakugifs.xyz/gifs/blush/RTpa96VrJa.gif"
+    ]
+  },
+  "cry": {
+    "reaction": "cry",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/cry/2f4cd2248ff46829.gif",
+      "https://cdn.otakugifs.xyz/gifs/cry/ttAISZIwgx.gif",
+      "https://cdn.otakugifs.xyz/gifs/cry/a9b7809bef688144.gif"
+    ]
+  },
+  "dance": {
+    "reaction": "dance",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/dance/e63dcb816a0978b2.gif",
+      "https://cdn.otakugifs.xyz/gifs/dance/058cd0dfbf7e981f.gif",
+      "https://cdn.otakugifs.xyz/gifs/dance/594d5fa6302b0e10.gif"
+    ]
+  },
+  "lewd": {
+    "reaction": "blush",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/blush/GhvFMH02zS.gif",
+      "https://cdn.otakugifs.xyz/gifs/blush/jEYLG5UfvY.gif",
+      "https://cdn.otakugifs.xyz/gifs/blush/101feac622d97739.gif"
+    ]
+  },
+  "pout": {
+    "reaction": "pout",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/pout/GPo5lHO2iX.gif",
+      "https://cdn.otakugifs.xyz/gifs/pout/a0431ebdb8c2113b.gif",
+      "https://cdn.otakugifs.xyz/gifs/pout/782aff8db3655739.gif"
+    ]
+  },
+  "shrug": {
+    "reaction": "shrug",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/shrug/904da3d6f6004ade.gif",
+      "https://cdn.otakugifs.xyz/gifs/shrug/9647cbc5d03a7b8b.gif"
+    ]
+  },
+  "sleepy": {
+    "reaction": "sleep",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/sleep/ffe1ede11feeb780.gif",
+      "https://cdn.otakugifs.xyz/gifs/sleep/0f251be54bb72e65.gif",
+      "https://cdn.otakugifs.xyz/gifs/sleep/3266614e188bcdd5.gif"
+    ]
+  },
+  "smile": {
+    "reaction": "smile",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smile/fedbcf7d55aae59d.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/4ce74643f35d606c.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/9244db112846d8c8.gif"
+    ]
+  },
+  "smug": {
+    "reaction": "smug",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smug/95780d391092ddb5.gif",
+      "https://cdn.otakugifs.xyz/gifs/smug/1d56f26879e52f7a.gif",
+      "https://cdn.otakugifs.xyz/gifs/smug/f3c4af78a724523f.gif"
+    ]
+  },
+  "thumbsup": {
+    "reaction": "thumbsup",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/thumbsup/e1ecfd7c7569c53b.gif",
+      "https://cdn.otakugifs.xyz/gifs/thumbsup/135a258d3a1a6c95.gif"
+    ]
+  },
+  "wag": {
+    "reaction": "happy",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/happy/20d2c2a4788f3c84.gif",
+      "https://cdn.otakugifs.xyz/gifs/happy/733a0ac9fcf79b9d.gif",
+      "https://cdn.otakugifs.xyz/gifs/happy/kD4v9darQUd5.gif"
+    ]
+  },
+  "thinking": {
+    "reaction": "confused",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/confused/f8e3af5327975524.gif",
+      "https://cdn.otakugifs.xyz/gifs/confused/f496db3f81b3cfb3.gif",
+      "https://cdn.otakugifs.xyz/gifs/confused/08583b134da89c9e.gif"
+    ]
+  },
+  "triggered": {
+    "reaction": "happy",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/happy/2870bb4a1b4dbf7a.gif",
+      "https://cdn.otakugifs.xyz/gifs/happy/kD4v9darQUd5.gif",
+      "https://cdn.otakugifs.xyz/gifs/happy/vhplowmpdJ.gif"
+    ]
+  },
+  "teehee": {
+    "reaction": "wink",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/wink/0b7ef4f56b56a606.gif",
+      "https://cdn.otakugifs.xyz/gifs/wink/1c383c21519a03f2.gif",
+      "https://cdn.otakugifs.xyz/gifs/wink/2d7699393d3762db.gif"
+    ]
+  },
+  "deredere": {
+    "reaction": "love",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/love/f2ebf1ab54d7af7a.gif",
+      "https://cdn.otakugifs.xyz/gifs/love/ad13109ed6ed7a0d.gif"
+    ]
+  },
+  "cuddle": {
+    "reaction": "cuddle",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/cuddle/f7a0437a100e7807.gif",
+      "https://cdn.otakugifs.xyz/gifs/cuddle/872a8e26d9ec4790.gif",
+      "https://cdn.otakugifs.xyz/gifs/cuddle/d102ff1e19d1f484.gif"
+    ]
+  },
+  "hug": {
+    "reaction": "hug",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/hug/6d915e537c818fa9.gif",
+      "https://cdn.otakugifs.xyz/gifs/hug/acbFO8l7Hi.gif",
+      "https://cdn.otakugifs.xyz/gifs/hug/Fd7apEdG1m.gif"
+    ]
+  },
+  "kiss": {
+    "reaction": "kiss",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/kiss/e5ba4cf1044a70a5.gif",
+      "https://cdn.otakugifs.xyz/gifs/kiss/W2zxPFRkrd.gif",
+      "https://cdn.otakugifs.xyz/gifs/kiss/55dce627608eb620.gif"
+    ]
+  },
+  "lick": {
+    "reaction": "lick",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/lick/68de3278a0041fcf.gif",
+      "https://cdn.otakugifs.xyz/gifs/lick/e14792b5f4433cc3.gif",
+      "https://cdn.otakugifs.xyz/gifs/lick/NO3S3QP4CQ.gif"
+    ]
+  },
+  "nom": {
+    "reaction": "bite",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/bite/912cdb636d8dcae1.gif",
+      "https://cdn.otakugifs.xyz/gifs/bite/655d4c17003f602b.gif",
+      "https://cdn.otakugifs.xyz/gifs/bite/ba4dffc1a8ba6e4d.gif"
+    ]
+  },
+  "pat": {
+    "reaction": "pat",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/pat/a2f5902d10f68ae5.gif",
+      "https://cdn.otakugifs.xyz/gifs/pat/19278030a3174e88.gif",
+      "https://cdn.otakugifs.xyz/gifs/pat/f738473258ae31f5.gif"
+    ]
+  },
+  "poke": {
+    "reaction": "poke",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/poke/1e2d642623174623.gif",
+      "https://cdn.otakugifs.xyz/gifs/poke/7ba5d933965fe1a3.gif",
+      "https://cdn.otakugifs.xyz/gifs/poke/0fac7376e78ccfe4.gif"
+    ]
+  },
+  "slap": {
+    "reaction": "slap",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/slap/2215a625136a1cda.gif",
+      "https://cdn.otakugifs.xyz/gifs/slap/aiEPmjYF5D.gif",
+      "https://cdn.otakugifs.xyz/gifs/slap/b8e3c1be7b5fd4e8.gif"
+    ]
+  },
+  "stare": {
+    "reaction": "stare",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/stare/UpeOsd0OjI.gif",
+      "https://cdn.otakugifs.xyz/gifs/stare/RJcZBNkYAO.gif",
+      "https://cdn.otakugifs.xyz/gifs/stare/3WRKONdF3U.gif"
+    ]
+  },
+  "highfive": {
+    "reaction": "celebrate",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/celebrate/6972def9c7c55de5.gif",
+      "https://cdn.otakugifs.xyz/gifs/celebrate/124b84f058d8d6bc.gif"
+    ]
+  },
+  "bite": {
+    "reaction": "bite",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/bite/fde14f48cf99baf0.gif",
+      "https://cdn.otakugifs.xyz/gifs/bite/2b869d0d6cd05a40.gif",
+      "https://cdn.otakugifs.xyz/gifs/bite/b9c349dfe1e57de6.gif"
+    ]
+  },
+  "greet": {
+    "reaction": "wave",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/wave/dd5adff27d4a281e.gif",
+      "https://cdn.otakugifs.xyz/gifs/wave/ca5f7fcafbfc9556.gif",
+      "https://cdn.otakugifs.xyz/gifs/wave/7256dff418cace9f.gif"
+    ]
+  },
+  "punch": {
+    "reaction": "punch",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/punch/2fd18184c78ec80d.gif",
+      "https://cdn.otakugifs.xyz/gifs/punch/6Nl4IdAcfX.gif",
+      "https://cdn.otakugifs.xyz/gifs/punch/7iu27NtD3W57.gif"
+    ]
+  },
+  "handholding": {
+    "reaction": "handhold",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/handhold/1v0ZK48bw9.gif",
+      "https://cdn.otakugifs.xyz/gifs/handhold/160b0440eb5c8996.gif",
+      "https://cdn.otakugifs.xyz/gifs/handhold/f02cb53ce0b33c39.gif"
+    ]
+  },
+  "tickle": {
+    "reaction": "tickle",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/tickle/TzBF26ci3U.gif",
+      "https://cdn.otakugifs.xyz/gifs/tickle/2aa89d7f7eac5a5a.gif",
+      "https://cdn.otakugifs.xyz/gifs/tickle/bf9a9e9b2dab67bb.gif"
+    ]
+  },
+  "kill": {
+    "reaction": "evillaugh",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/evillaugh/ytmatD5XFeVM.gif",
+      "https://cdn.otakugifs.xyz/gifs/evillaugh/ZRQY3pj88xHm.gif",
+      "https://cdn.otakugifs.xyz/gifs/evillaugh/b6931cac5154e979.gif"
+    ]
+  },
+  "bully": {
+    "reaction": "smack",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smack/504b9994f7248a46.gif",
+      "https://cdn.otakugifs.xyz/gifs/smack/78c956974f371f70.gif",
+      "https://cdn.otakugifs.xyz/gifs/smack/bc7b0879f90cf6f7.gif"
+    ]
+  },
+  "thonking": {
+    "reaction": "confused",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/confused/f8e3af5327975524.gif",
+      "https://cdn.otakugifs.xyz/gifs/confused/f496db3f81b3cfb3.gif",
+      "https://cdn.otakugifs.xyz/gifs/confused/08583b134da89c9e.gif"
+    ]
+  },
+  "scoff": {
+    "reaction": "smug",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smug/95780d391092ddb5.gif",
+      "https://cdn.otakugifs.xyz/gifs/smug/1d56f26879e52f7a.gif",
+      "https://cdn.otakugifs.xyz/gifs/smug/f3c4af78a724523f.gif"
+    ]
+  },
+  "happy": {
+    "reaction": "smile",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smile/fedbcf7d55aae59d.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/4ce74643f35d606c.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/9244db112846d8c8.gif"
+    ]
+  },
+  "thumbs": {
+    "reaction": "thumbsup",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/thumbsup/e1ecfd7c7569c53b.gif",
+      "https://cdn.otakugifs.xyz/gifs/thumbsup/135a258d3a1a6c95.gif"
+    ]
+  },
+  "grin": {
+    "reaction": "smile",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/smile/fedbcf7d55aae59d.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/4ce74643f35d606c.gif",
+      "https://cdn.otakugifs.xyz/gifs/smile/9244db112846d8c8.gif"
+    ]
+  },
+  "hold": {
+    "reaction": "handhold",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/handhold/1v0ZK48bw9.gif",
+      "https://cdn.otakugifs.xyz/gifs/handhold/160b0440eb5c8996.gif",
+      "https://cdn.otakugifs.xyz/gifs/handhold/f02cb53ce0b33c39.gif"
+    ]
+  },
+  "pats": {
+    "reaction": "pat",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/pat/a2f5902d10f68ae5.gif",
+      "https://cdn.otakugifs.xyz/gifs/pat/19278030a3174e88.gif",
+      "https://cdn.otakugifs.xyz/gifs/pat/f738473258ae31f5.gif"
+    ]
+  },
+  "wave": {
+    "reaction": "wave",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/wave/dd5adff27d4a281e.gif",
+      "https://cdn.otakugifs.xyz/gifs/wave/ca5f7fcafbfc9556.gif",
+      "https://cdn.otakugifs.xyz/gifs/wave/7256dff418cace9f.gif"
+    ]
+  },
+  "boop": {
+    "reaction": "poke",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/poke/1e2d642623174623.gif",
+      "https://cdn.otakugifs.xyz/gifs/poke/7ba5d933965fe1a3.gif",
+      "https://cdn.otakugifs.xyz/gifs/poke/0fac7376e78ccfe4.gif"
+    ]
+  },
+  "snuggle": {
+    "reaction": "cuddle",
+    "urls": [
+      "https://cdn.otakugifs.xyz/gifs/cuddle/f7a0437a100e7807.gif",
+      "https://cdn.otakugifs.xyz/gifs/cuddle/872a8e26d9ec4790.gif",
+      "https://cdn.otakugifs.xyz/gifs/cuddle/d102ff1e19d1f484.gif"
+    ]
+  }
+}

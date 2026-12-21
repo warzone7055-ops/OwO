@@ -1,0 +1,37 @@
+========================================================
+OFFICIAL OWO BOT DISCORD PROFILE (DIRECT FROM DISCORD API)
+========================================================
+
+Bot Name:        OwO (OwO#8456)
+App / User ID:   408785106942164992
+Official Site:   https://owobot.com
+
+Bio ("About Me" — copy-paste into Discord Developer Portal):
+OwO What's this? Type 'owo help' for a list of commands!
+
+Live Status / Activity (configured automatically in bot.py):
+Type: Streaming (type = 1)
+Text:  with {guilds} servers!
+URL:  https://www.twitch.tv/owobotplays
+
+Official Embed Colors (from Discord-OwO-Bot config.json):
+Default Embed: #7DBCEB (8240363)
+Success:       #00FF00 (65280)
+Fail:          #FF0000 (16711680)
+Timeout:       #616163 (6381923)
+
+Official Media Included in assets/:
+- assets/logo.png         -> Real OwO Bot Discord Avatar (512x512 PNG)
+- assets/banner.png       -> Real OwO Bot Support Server Banner (960x540 PNG)
+- assets/banner.gif       -> Real OwO Bot Support Server Animated Banner (960x540 GIF)
+- assets/splash.png       -> Real OwO Bot Support Server Invite Splash (1024x576 PNG)
+- assets/memes/*          -> All 8 official meme templates
+
+Note: On Discord itself, the bot account (408785106942164992) has banner: null
+(no profile banner set). The banner.png / banner.gif / splash.png files here
+are the REAL official banners from discord.gg/owobot (Guild ID: 420104212895105044).
+
+Owner Settings in this Clone:
+Owner ID: 1551543508991611075
+- Unlimited `owo give @user <amount>` (zero balance deduction)
+- 100% luck across hunt, autohunt, lootbox, crate, slots, coinflip, dice, blackjack, highlow, mines, snailgarden, battle, pray, bell

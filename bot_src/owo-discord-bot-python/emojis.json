@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "416043450337853441",
+    "name": "cowoncy",
+    "label": "Cowoncy",
+    "a": 0,
+    "g": "core",
+    "meta": "Official currency icon"
+  },
+  {
+    "id": "427352600476647425",
+    "name": "box",
+    "label": "Lootbox",
+    "a": 0,
+    "g": "core",
+    "meta": "Standard gem lootbox (ID 050)"
+  },
+  {
+    "id": "725570544065445919",
+    "name": "flootbox",
+    "label": "Fabled Lootbox",
+    "a": 1,
+    "g": "core",
+    "meta": "Animated fabled lootbox"
+  },
+  {
+    "id": "523771259302182922",
+    "name": "crate",
+    "label": "Weapon Crate",
+    "a": 0,
+    "g": "core",
+    "meta": "Official battle weapon crate (ID 100)"
+  },
+  {
+    "id": "423020737364885525",
+    "name": "cookieeat",
+    "label": "Cookie (Animated)",
+    "a": 1,
+    "g": "core",
+    "meta": "Daily owo cookie animated icon"
+  },
+  {
+    "id": "451638978299428875",
+    "name": "essence",
+    "label": "Essence",
+    "a": 1,
+    "g": "core",
+    "meta": "Animal sacrifice currency for HuntBot"
+  },
+  {
+    "id": "655902978712272917",
+    "name": "weaponshard",
+    "label": "Weapon Shard",
+    "a": 0,
+    "g": "core",
+    "meta": "Used to upgrade/reroll weapons"
+  },
+  {
+    "id": "816240025942753350",
+    "name": "owo",
+    "label": "OwO Icon",
+    "a": 0,
+    "g": "core",
+    "meta": "Official bot badge emoji"
+  },
+  {
+    "id": "1171297059429691412",
+    "name": "owo_woah",
+    "label": "OwO Woah",
+    "a": 0,
+    "g": "core",
+    "meta": "Official OwO Bot reaction"
+  },
+  {
+    "id": "1112982715449495592",
+    "name": "owo_cry",
+    "label": "OwO Cry",
+    "a": 1,
+    "g": "core",
+    "meta": "Animated official OwO reaction"
+  },
+  {
+    "id": "808212600277958667",
+    "name": "check_box",
+    "label": "Checklist Checked",
+    "a": 0,
+    "g": "core",
+    "meta": "Completed task in owo checklist"
+  },
+  {
+    "id": "808212600533942322",
+    "name": "blank_box",
+    "label": "Checklist Blank",
+    "a": 0,
+    "g": "core",
+    "meta": "Pending task in owo checklist"
+  },
+  {
+    "id": "808212600331829259",
+    "name": "cross_box",
+    "label": "Checklist Cross",
+    "a": 0,
+    "g": "core",
+    "meta": "Unavailable task in owo checklist"
+  },
+  {
+    "id": "416520037713838081",
+    "name": "common",
+    "label": "Common Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 58.8489% \u00b7 Sell 1 \u00b7 1 essence \u00b7 1 XP"
+  },
+  {
+    "id": "416520056269176842",
+    "name": "uncommon",
+    "label": "Uncommon Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 30% \u00b7 Sell 3 \u00b7 5 essence \u00b7 10 XP"
+  },
+  {
+    "id": "416520066629107712",
+    "name": "rare",
+    "label": "Rare Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 10% \u00b7 Sell 10 \u00b7 20 essence \u00b7 20 XP"
+  },
+  {
+    "id": "416520722987614208",
+    "name": "epic",
+    "label": "Epic Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 1% \u00b7 Sell 250 \u00b7 250 essence \u00b7 400 XP"
+  },
+  {
+    "id": "416520808501084162",
+    "name": "mythic",
+    "label": "Mythical Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 0.1% \u00b7 Sell 5,000 \u00b7 3,000 essence \u00b7 1,000 XP"
+  },
+  {
+    "id": "417955061801680909",
+    "name": "legendary",
+    "label": "Legendary Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.05% \u00b7 Sell 15,000 \u00b7 10,000 essence \u00b7 2,000 XP"
+  },
+  {
+    "id": "510023576489951232",
+    "name": "gem",
+    "label": "Gem Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.01% \u00b7 Sell 30,000 \u00b7 20,000 essence \u00b7 5,000 XP"
+  },
+  {
+    "id": "438857004493307907",
+    "name": "fabled",
+    "label": "Fabled Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.001% \u00b7 Sell 250,000 \u00b7 100,000 essence \u00b7 100,000 XP"
+  },
+  {
+    "id": "728812986147274835",
+    "name": "distorted",
+    "label": "Distorted Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.00025% \u00b7 Sell 300,000 \u00b7 200,000 essence \u00b7 100,000 XP"
+  },
+  {
+    "id": "459203677438083074",
+    "name": "hidden",
+    "label": "Hidden Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.0001% \u00b7 Sell 1,000,000 \u00b7 500,000 essence \u00b7 300,000 XP"
+  },
+  {
+    "id": "417473893368987649",
+    "name": "slot_gif",
+    "label": "Slot Gif",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "417475705719226369",
+    "name": "eggplant",
+    "label": "Eggplant",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "417475705899712522",
+    "name": "heart",
+    "label": "Heart",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "417475705178161162",
+    "name": "cherry",
+    "label": "Cherry",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "417475705899843604",
+    "name": "o_",
+    "label": "O",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "417475705920684053",
+    "name": "w_",
+    "label": "W",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "436677458339823636",
+    "name": "coinflip",
+    "label": "Coinflip",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official owo coinflip icon"
+  },
+  {
+    "id": "436677933977960478",
+    "name": "head",
+    "label": "Head",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo coinflip icon"
+  },
+  {
+    "id": "436677926398853120",
+    "name": "tail",
+    "label": "Tail",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo coinflip icon"
+  },
+  {
+    "id": "590393333331918859",
+    "name": "cring",
+    "label": "Common Ring",
+    "a": 0,
+    "g": "rings",
+    "meta": "Shop ID 1 \u00b7 10 cowoncy"
+  },
+  {
+    "id": "590393334015721524",
+    "name": "uring",
+    "label": "Uncommon Ring",
+    "a": 0,
+    "g": "rings",
+    "meta": "Shop ID 2 \u00b7 100 cowoncy"
+  },
+  {
+    "id": "590393334384558110",
+    "name": "rring",
+    "label": "Rare Ring",
+    "a": 0,
+    "g": "rings",
+    "meta": "Shop ID 3 \u00b7 1,000 cowoncy"
+  },
+  {
+    "id": "590393334036693004",
+    "name": "ering",
+    "label": "Epic Ring",
+    "a": 0,
+    "g": "rings",
+    "meta": "Shop ID 4 \u00b7 10,000 cowoncy"
+  },
+  {
+    "id": "590393334003138570",
+    "name": "mring",
+    "label": "Mythical Ring",
+    "a": 0,
+    "g": "rings",
+    "meta": "Shop ID 5 \u00b7 100,000 cowoncy"
+  },
+  {
+    "id": "590393335819272203",
+    "name": "lring",
+    "label": "Legendary Ring",
+    "a": 1,
+    "g": "rings",
+    "meta": "Shop ID 6 \u00b7 1,000,000 cowoncy"
+  },
+  {
+    "id": "590393335915479040",
+    "name": "fring",
+    "label": "Fabled Ring",
+    "a": 1,
+    "g": "rings",
+    "meta": "Shop ID 7 \u00b7 10,000,000 cowoncy"
+  },
+  {
+    "id": "492572122120585240",
+    "name": "cgem1",
+    "label": "Common Hunting Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 051 \u00b7 Drop 22% \u00b7 +1 animals \u00b7 25 hunts"
+  },
+  {
+    "id": "492572122514980864",
+    "name": "ugem1",
+    "label": "Uncommon Hunting Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 052 \u00b7 Drop 22% \u00b7 +3 animals \u00b7 25 hunts"
+  },
+  {
+    "id": "492572122888011776",
+    "name": "rgem1",
+    "label": "Rare Hunting Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 053 \u00b7 Drop 20% \u00b7 +4 animals \u00b7 50 hunts"
+  },
+  {
+    "id": "492572122477101056",
+    "name": "egem1",
+    "label": "Epic Hunting Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 054 \u00b7 Drop 20% \u00b7 +5 animals \u00b7 75 hunts"
+  },
+  {
+    "id": "492572122590478356",
+    "name": "mgem1",
+    "label": "Mythical Hunting Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 055 \u00b7 Drop 10% \u00b7 +6 animals \u00b7 75 hunts"
+  },
+  {
+    "id": "492572124251422720",
+    "name": "lgem1",
+    "label": "Legendary Hunting Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 056 \u00b7 Drop 5% \u00b7 +7 animals \u00b7 100 hunts"
+  },
+  {
+    "id": "492572124070936586",
+    "name": "fgem1",
+    "label": "Fabled Hunting Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 057 \u00b7 Drop 1% \u00b7 +9 animals \u00b7 100 hunts"
+  },
+  {
+    "id": "510366792024195072",
+    "name": "cgem3",
+    "label": "Common Empowering Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 065 \u00b7 Drop 22% \u00b7 50 hunts"
+  },
+  {
+    "id": "510366792095367189",
+    "name": "ugem3",
+    "label": "Uncommon Empowering Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 066 \u00b7 Drop 22% \u00b7 100 hunts"
+  },
+  {
+    "id": "510366792653340674",
+    "name": "rgem3",
+    "label": "Rare Empowering Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 067 \u00b7 Drop 20% \u00b7 250 hunts"
+  },
+  {
+    "id": "510366792800272394",
+    "name": "egem3",
+    "label": "Epic Empowering Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 068 \u00b7 Drop 20% \u00b7 450 hunts"
+  },
+  {
+    "id": "510366792447819777",
+    "name": "mgem3",
+    "label": "Mythical Empowering Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 069 \u00b7 Drop 10% \u00b7 525 hunts"
+  },
+  {
+    "id": "510366794729652224",
+    "name": "lgem3",
+    "label": "Legendary Empowering Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 070 \u00b7 Drop 5% \u00b7 800 hunts"
+  },
+  {
+    "id": "510366794792566785",
+    "name": "fgem3",
+    "label": "Fabled Empowering Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 071 \u00b7 Drop 1% \u00b7 1000 hunts"
+  },
+  {
+    "id": "510366763255463936",
+    "name": "cgem4",
+    "label": "Common Lucky Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 072 \u00b7 Drop 22% \u00b7 +1 animals \u00b7 50 hunts"
+  },
+  {
+    "id": "510366764249382922",
+    "name": "ugem4",
+    "label": "Uncommon Lucky Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 073 \u00b7 Drop 22% \u00b7 +2 animals \u00b7 100 hunts"
+  },
+  {
+    "id": "510366763884478464",
+    "name": "rgem4",
+    "label": "Rare Lucky Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 074 \u00b7 Drop 20% \u00b7 +3 animals \u00b7 250 hunts"
+  },
+  {
+    "id": "510366763972558848",
+    "name": "egem4",
+    "label": "Epic Lucky Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 075 \u00b7 Drop 20% \u00b7 +4 animals \u00b7 450 hunts"
+  },
+  {
+    "id": "510366763993661440",
+    "name": "mgem4",
+    "label": "Mythical Lucky Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 076 \u00b7 Drop 10% \u00b7 +5 animals \u00b7 525 hunts"
+  },
+  {
+    "id": "510366765826572295",
+    "name": "lgem4",
+    "label": "Legendary Lucky Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 077 \u00b7 Drop 5% \u00b7 +6 animals \u00b7 800 hunts"
+  },
+  {
+    "id": "510366765340033025",
+    "name": "fgem4",
+    "label": "Fabled Lucky Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 078 \u00b7 Drop 1% \u00b7 +7 animals \u00b7 1000 hunts"
+  },
+  {
+    "id": "1101735557001908274",
+    "name": "fstar",
+    "label": "Fabled Special Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 085 \u00b7 Drop 1% \u00b7 1000 hunts"
+  },
+  {
+    "id": "593971680737624065",
+    "name": "naruhodo",
+    "label": "Naruhodo",
+    "a": 1,
+    "g": "core",
+    "meta": "Official animated utility reaction"
+  },
+  {
+    "id": "489278383646048286",
+    "name": "bot",
+    "label": "Bot Badge",
+    "a": 0,
+    "g": "core",
+    "meta": "Official bot indicator"
+  },
+  {
+    "id": "416100711412137984",
+    "name": "question",
+    "label": "Question",
+    "a": 0,
+    "g": "core",
+    "meta": "Help & unknown item icon"
+  },
+  {
+    "id": "815767124680114206",
+    "name": "cticket",
+    "label": "Common Ticket",
+    "a": 0,
+    "g": "core",
+    "meta": "Official perk ticket"
+  },
+  {
+    "id": "930641266159517726",
+    "name": "wcticket",
+    "label": "Weapon Ticket",
+    "a": 0,
+    "g": "core",
+    "meta": "Official weapon perk ticket"
+  },
+  {
+    "id": "1065956261541195898",
+    "name": "gticket",
+    "label": "Giveaway Ticket",
+    "a": 0,
+    "g": "core",
+    "meta": "Official giveaway ticket"
+  },
+  {
+    "id": "444365501708107786",
+    "name": "ban",
+    "label": "Ban Icon",
+    "a": 0,
+    "g": "core",
+    "meta": "Admin moderation icon"
+  },
+  {
+    "id": "1113724195155738675",
+    "name": "comb",
+    "label": "Honeycomb",
+    "a": 0,
+    "g": "core",
+    "meta": "Official social item"
+  },
+  {
+    "id": "449705754522419222",
+    "name": "patreon",
+    "label": "Patreon Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity 0.5% \u00b7 Sell 1,000 \u00b7 500 essence \u00b7 400 XP"
+  },
+  {
+    "id": "427935192137859073",
+    "name": "special",
+    "label": "Special Rank",
+    "a": 0,
+    "g": "ranks",
+    "meta": "Rarity Special \u00b7 Sell 6,000 \u00b7 5,000 essence \u00b7 500 XP"
+  },
+  {
+    "id": "716545289497870407",
+    "name": "botrank",
+    "label": "Bot Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity Special \u00b7 Sell 50,000 \u00b7 10,000 essence \u00b7 100,000 XP"
+  },
+  {
+    "id": "483053960337293321",
+    "name": "cpatreon",
+    "label": "Cpatreon Rank",
+    "a": 1,
+    "g": "ranks",
+    "meta": "Rarity 0.01% \u00b7 Sell 50,000 \u00b7 25,000 essence \u00b7 2,000 XP"
+  },
+  {
+    "id": "492803120267788298",
+    "name": "cgem2",
+    "label": "Common Patreon Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 058 \u00b7 Drop 22% \u00b7 25 hunts"
+  },
+  {
+    "id": "492803121970413569",
+    "name": "ugem2",
+    "label": "Uncommon Patreon Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 059 \u00b7 Drop 22% \u00b7 50 hunts"
+  },
+  {
+    "id": "492803121420959746",
+    "name": "rgem2",
+    "label": "Rare Patreon Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 060 \u00b7 Drop 20% \u00b7 75 hunts"
+  },
+  {
+    "id": "492803121245061131",
+    "name": "egem2",
+    "label": "Epic Patreon Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 061 \u00b7 Drop 20% \u00b7 100 hunts"
+  },
+  {
+    "id": "492803121840521276",
+    "name": "mgem2",
+    "label": "Mythical Patreon Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 062 \u00b7 Drop 10% \u00b7 200 hunts"
+  },
+  {
+    "id": "492803122503352321",
+    "name": "lgem2",
+    "label": "Legendary Patreon Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 063 \u00b7 Drop 5% \u00b7 300 hunts"
+  },
+  {
+    "id": "492804215408820225",
+    "name": "fgem2",
+    "label": "Fabled Patreon Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 064 \u00b7 Drop 1% \u00b7 500 hunts"
+  },
+  {
+    "id": "1101731000721096744",
+    "name": "cstar",
+    "label": "Common Special Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 079 \u00b7 Drop 22% \u00b7 50 hunts"
+  },
+  {
+    "id": "1101731011236220998",
+    "name": "ustar",
+    "label": "Uncommon Special Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 080 \u00b7 Drop 22% \u00b7 100 hunts"
+  },
+  {
+    "id": "1101731009684328479",
+    "name": "rstar",
+    "label": "Rare Special Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 081 \u00b7 Drop 20% \u00b7 250 hunts"
+  },
+  {
+    "id": "1101731002021330974",
+    "name": "estar",
+    "label": "Epic Special Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 082 \u00b7 Drop 20% \u00b7 450 hunts"
+  },
+  {
+    "id": "1101731007918526524",
+    "name": "mstar",
+    "label": "Mythical Special Gem",
+    "a": 0,
+    "g": "gems",
+    "meta": "ID 083 \u00b7 Drop 10% \u00b7 525 hunts"
+  },
+  {
+    "id": "1101731005473230880",
+    "name": "lstar",
+    "label": "Legendary Special Gem",
+    "a": 1,
+    "g": "gems",
+    "meta": "ID 084 \u00b7 Drop 5% \u00b7 800 hunts"
+  },
+  {
+    "id": "417475705912426496",
+    "name": "cowoncy",
+    "label": "Cowoncy",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official owo slots reel icon"
+  },
+  {
+    "id": "467565463996465162",
+    "name": "10cf",
+    "label": "10cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463979687947",
+    "name": "10df",
+    "label": "10df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463317250049",
+    "name": "10hf",
+    "label": "10hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "802675577214861342",
+    "name": "10sf",
+    "label": "10sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565449736093696",
+    "name": "2cf",
+    "label": "2cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565459756285962",
+    "name": "2df",
+    "label": "2df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565456463495169",
+    "name": "2hf",
+    "label": "2hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565461886992394",
+    "name": "2sf",
+    "label": "2sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565457566859265",
+    "name": "3cf",
+    "label": "3cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462071410708",
+    "name": "3df",
+    "label": "3df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565459756154890",
+    "name": "3hf",
+    "label": "3hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462092382208",
+    "name": "3sf",
+    "label": "3sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565460401946654",
+    "name": "4cf",
+    "label": "4cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462180593665",
+    "name": "4df",
+    "label": "4df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462335782932",
+    "name": "4hf",
+    "label": "4hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462864265228",
+    "name": "4sf",
+    "label": "4sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565461010251778",
+    "name": "5cf",
+    "label": "5cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463195484180",
+    "name": "5df",
+    "label": "5df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565460422918145",
+    "name": "5hf",
+    "label": "5hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463304536085",
+    "name": "5sf",
+    "label": "5sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462868197376",
+    "name": "6cf",
+    "label": "6cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463556325376",
+    "name": "6df",
+    "label": "6df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565460590690315",
+    "name": "6hf",
+    "label": "6hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463938007051",
+    "name": "6sf",
+    "label": "6sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565460892942357",
+    "name": "7cf",
+    "label": "7cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463170187264",
+    "name": "7df",
+    "label": "7df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565460938948608",
+    "name": "7hf",
+    "label": "7hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463703126016",
+    "name": "7sf",
+    "label": "7sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463333765130",
+    "name": "8cf",
+    "label": "8cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565464017436672",
+    "name": "8df",
+    "label": "8df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565461517762560",
+    "name": "8hf",
+    "label": "8hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565464000659486",
+    "name": "8sf",
+    "label": "8sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463262461963",
+    "name": "9cf",
+    "label": "9cf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463518314497",
+    "name": "9df",
+    "label": "9df",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565461895118877",
+    "name": "9hf",
+    "label": "9hf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "802675578586136598",
+    "name": "9sf",
+    "label": "9sf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462566338561",
+    "name": "acf",
+    "label": "Acf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463992401920",
+    "name": "adf",
+    "label": "Adf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462063022110",
+    "name": "ahf",
+    "label": "Ahf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463950458890",
+    "name": "asf",
+    "label": "Asf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462163685396",
+    "name": "jcf",
+    "label": "Jcf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463631691784",
+    "name": "jdf",
+    "label": "Jdf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565461702443008",
+    "name": "jhf",
+    "label": "Jhf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463753195520",
+    "name": "jsf",
+    "label": "Jsf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462775922697",
+    "name": "kcf",
+    "label": "Kcf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463891607573",
+    "name": "kdf",
+    "label": "Kdf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462192914433",
+    "name": "khf",
+    "label": "Khf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463639949313",
+    "name": "ksf",
+    "label": "Ksf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463757520896",
+    "name": "qcf",
+    "label": "Qcf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565463665115138",
+    "name": "qdf",
+    "label": "Qdf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "467565462902013972",
+    "name": "qhf",
+    "label": "Qhf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "802675578427539526",
+    "name": "qsf",
+    "label": "Qsf",
+    "a": 1,
+    "g": "gamble",
+    "meta": "Official animated Blackjack card flip"
+  },
+  {
+    "id": "457412291877404674",
+    "name": "10c",
+    "label": "10c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292871585794",
+    "name": "10d",
+    "label": "10d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293236621312",
+    "name": "10h",
+    "label": "10h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291093069826",
+    "name": "10s",
+    "label": "10s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412287389630475",
+    "name": "2c",
+    "label": "2c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292116611084",
+    "name": "2d",
+    "label": "2d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292766597140",
+    "name": "2h",
+    "label": "2h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412287372722176",
+    "name": "2s",
+    "label": "2s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291764420608",
+    "name": "3c",
+    "label": "3c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292938563604",
+    "name": "3d",
+    "label": "3d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292758470659",
+    "name": "3h",
+    "label": "3h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291382738954",
+    "name": "3s",
+    "label": "3s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291290464267",
+    "name": "4c",
+    "label": "4c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292775116800",
+    "name": "4d",
+    "label": "4d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293056266250",
+    "name": "4h",
+    "label": "4h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412290988343296",
+    "name": "4s",
+    "label": "4s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291655106561",
+    "name": "5c",
+    "label": "5c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293244747791",
+    "name": "5d",
+    "label": "5d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293223776287",
+    "name": "5h",
+    "label": "5h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291059646465",
+    "name": "5s",
+    "label": "5s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292166811659",
+    "name": "6c",
+    "label": "6c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293068718103",
+    "name": "6d",
+    "label": "6d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292993351682",
+    "name": "6h",
+    "label": "6h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291303047208",
+    "name": "6s",
+    "label": "6s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292083187743",
+    "name": "7c",
+    "label": "7c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293253267476",
+    "name": "7d",
+    "label": "7d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293232164865",
+    "name": "7h",
+    "label": "7h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291302916096",
+    "name": "7s",
+    "label": "7s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291780935691",
+    "name": "8c",
+    "label": "8c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292976574476",
+    "name": "8d",
+    "label": "8d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293207130123",
+    "name": "8h",
+    "label": "8h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291004989441",
+    "name": "8s",
+    "label": "8s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291651043329",
+    "name": "9c",
+    "label": "9c",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293257330688",
+    "name": "9d",
+    "label": "9d",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412293253267466",
+    "name": "9h",
+    "label": "9h",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291378413578",
+    "name": "9s",
+    "label": "9s",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292238114826",
+    "name": "ac",
+    "label": "Ac",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "802675572143554601",
+    "name": "ad",
+    "label": "Ad",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412292972249093",
+    "name": "ah",
+    "label": "Ah",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457412291457974272",
+    "name": "as",
+    "label": "As",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  },
+  {
+    "id": "457084762230751254",
+    "name": "cardback",
+    "label": "Cardback",
+    "a": 0,
+    "g": "gamble",
+    "meta": "Official Blackjack playing card"
+  }
+]

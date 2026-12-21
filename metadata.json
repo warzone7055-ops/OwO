@@ -1,0 +1,6 @@
+{
+  "name": "OwO Bot Guide",
+  "description": "Mobile-first Discord OwO Bot guide with commands, live simulated replies, emojis, animals, and downloadable stickers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
